@@ -1,0 +1,6 @@
+{
+  "name": "Jeski Studios Portfolio",
+  "description": "An austere luxury Bugatti-inspired digital portfolio and engineering showcase for Jesse Ikebuaso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
